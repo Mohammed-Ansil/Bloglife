@@ -1,0 +1,82 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+i {
+    margin: 0px 0px;
+    padding: 1cap 1cap;
+    color: white;
+}
+
+
+
+.nav{
+    background-color: black;
+    color: white;
+    width: 100%;
+}
+a :hover{
+    background-color:white;
+    color: black;
+}
+
+
+
+.w3-image{
+    position: relative;
+}
+#janes{
+    position: absolute;
+    top: 82%;
+    left: 2%;
+}
+.hdr1{
+    text-align: center;
+    padding: 52px 16px;
+    background-color: whitesmoke;
+    padding: 2rem;
+    
+}
+.hdr2 img{
+    width:100%;
+}
+
+#sub{
+    background-color: rgb(141, 140, 140);
+    /* color: whitesmoke; */
+    /* opacity: 45%; */
+    padding: 2vh;
+    font-size: large;
+    font-family: oswald;
+    font-weight: 100;
+}
+li:hover {
+    background-color: lightgrey;
+}
+.kkm {
+    display: flex;
+}
+li {
+    padding: 0.5cap 0.6cap;
+    
+}
+li p{
+    padding-left: 1cap ;
+}
+.addcard {
+    display: grid ;
+    place-items: center;
+}
+.headttl{
+    width: 66.66666%;
+    padding: 2rem;
+    background-color: rgb(255, 255, 255);
+}
+.headttl2{
+    width: 33.33333%;
+}
+
+/* #adds{
+    display: grid;
+    place-content: center;
+} */
